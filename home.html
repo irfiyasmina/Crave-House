@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crave House - Home</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- TAILWIND CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-script { font-family: 'Caveat', cursive; }
+    </style>
+</head>
+
+<body class="bg-[#f9f5ee] text-[#231915]">
+
+<!-- ================= NAVBAR ================= -->
+<nav class="bg-[#3d110d] text-white px-5 md:px-10 lg:px-16 py-3 sticky top-0 z-50 shadow-md">
+    <div class="flex justify-between items-center max-w-7xl mx-auto">
+
+        <!-- LOGO VIDEO -->
+        <a href="home.html" class="flex items-center gap-3">
+            <video class="w-14 h-14 md:w-16 md:h-16 object-cover rounded-full shrink-0" autoplay muted loop playsinline preload="auto">
+                <source src="images/logo.mp4" type="video/mp4">
+            </video>
+            <div class="flex flex-col justify-center">
+                <span class="font-script text-2xl md:text-3xl font-bold text-[#f5b027] leading-none">Crave House</span>
+                <span class="text-[8px] md:text-[10px] tracking-[0.2em] text-[#f9e8d2]/80 uppercase mt-1">GOOD FOOD • HAPPY MOOD</span>
+            </div>
+        </a>
+
+        <div class="hidden md:flex gap-5 lg:gap-8 text-xs lg:text-sm font-medium text-[#f9e8d2]/85">
+            <a href="home.html" class="text-[#f5b027] border-b-2 border-[#f5b027] pb-1 transition">Home</a>
+            <a href="menu.html" class="hover:text-[#f5b027] transition border-b-2 border-transparent pb-1">Menu</a>
+            <a href="about.html" class="hover:text-[#f5b027] transition border-b-2 border-transparent pb-1">About</a>
+            <a href="testimoni.html" class="hover:text-[#f5b027] transition border-b-2 border-transparent pb-1">Testimoni</a>
+            <a href="contact.html" class="hover:text-[#f5b027] transition border-b-2 border-transparent pb-1">Contact</a>
+            <a href="developer.html" class="hover:text-[#f5b027] transition border-b-2 border-transparent pb-1">Developer</a>
+        </div>
+
+        <!-- BUTTON & CART -->
+        <div class="flex items-center gap-3 md:gap-4">
+            <!-- CART ICON -->
+            <a href="menu.html" class="bg-white/10 hover:bg-white/20 px-3 py-2 rounded-full text-xs font-bold text-[#f9e8d2] flex items-center gap-1.5 transition">
+                <span>🛒</span>
+                <span id="cartBadge">0</span>
+            </a>
+
+            <a href="menu.html" class="hidden sm:block bg-[#f5b027] hover:bg-[#e09d19] text-[#231915] font-bold px-4 md:px-6 py-2.5 rounded-full text-xs md:text-sm transition whitespace-nowrap">
+                Order Now →
+            </a>
+
+            <!-- MOBILE & TABLET HAMBURGER BUTTON -->
+            <button id="menuButton" class="md:hidden text-2xl text-[#f5b027]" aria-label="Buka menu navigasi" aria-expanded="false">
+                ☰
+            </button>
+        </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden flex-col gap-4 mt-4 pb-4 text-sm md:hidden border-t border-white/10 pt-4">
+        <a href="home.html" class="text-[#f5b027]">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="testimoni.html">Testimoni</a>
+        <a href="contact.html">Contact</a>
+        <a href="developer.html">Developer</a>
+        <a href="menu.html" class="bg-[#f5b027] text-[#231915] font-bold px-5 py-3 rounded-full text-center mt-2">
+            Order Now →
+        </a>
+    </div>
+</nav>
+
+<!--  HERO SECTION  -->
+<section id="home" class="px-5 md:px-10 lg:px-16 pt-8 pb-10">
+    <div class="max-w-7xl mx-auto relative bg-[#3d110d] text-white rounded-[2rem] flex flex-col md:flex-row items-center overflow-hidden shadow-2xl border-4 border-[#f5b027]/20">
+        <!-- TEXT -->
+        <div class="relative z-10 w-full md:w-1/2 px-6 md:px-10 lg:px-16 py-12 md:py-16">
+            <p class="text-[#f5b027] font-bold text-xs tracking-[0.2em] uppercase mb-4">
+                FRESH • HOT • DELICIOUS
+            </p>
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight">
+                <span class="text-[#f5b027]">BURGER &</span> CRISPY
+                <span class="font-script text-[#f5b027] text-4xl md:text-6xl lg:text-7xl inline-block -rotate-6 ml-1">
+                    Love
+                </span>
+            </h1>
+            <p class="text-[#f9e8d2]/85 text-sm md:text-base mb-8 leading-relaxed">
+                Dari burger daging sapi juicy hingga ayam goreng renyah, kami menyajikan hidangan terbaik dengan bahan segar pilihan untukmu.
+            </p>
+            <a href="menu.html" class="inline-block bg-[#d94126] hover:bg-[#bf331a] text-white font-bold px-8 py-4 rounded-full text-sm transition shadow-lg">
+                Lihat Menu Kami
+            </a>
+
+            <!-- KEUNGGULAN -->
+            <div class="grid grid-cols-3 gap-4 mt-10 pt-6 border-t border-white/15 text-xs text-[#f9e8d2]">
+                <div><p class="font-bold text-[#f5b027] text-base md:text-lg mb-1">100%</p><p>Daging Segar</p></div>
+                <div><p class="font-bold text-[#f5b027] text-base md:text-lg mb-1">15m</p><p>Cepat Saji</p></div>
+                <div><p class="font-bold text-[#f5b027] text-base md:text-lg mb-1">4.9★</p><p>Rating Rasa</p></div>
+            </div>
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="w-full md:w-1/2 h-72 md:h-[500px] lg:h-[600px]">
+            <img src="images/bg atas.png" alt="Delicious Burger" class="w-full h-full object-cover bg-[#3d110d]">
+        </div>
+    </div>
+</section>
+
+<!--  OUR STORY  -->
+<section id="our-story" class="px-5 md:px-10 lg:px-16 py-16">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 lg:gap-12 items-center">
+        <!-- IMAGE -->
+        <div class="relative">
+            <img src="images/restaurant.jpe" alt="Crave House Food" class="w-full h-[350px] md:h-[400px] lg:h-[420px] object-cover rounded-3xl shadow-xl">
+            <div class="absolute -bottom-5 -right-4 bg-[#f5b027] text-[#3d110d] px-6 py-4 rounded-xl shadow-lg border-2 border-white">
+                <p class="font-script text-3xl font-bold">Since Day One</p>
+                <p class="text-xs font-semibold tracking-widest">MADE WITH LOVE</p>
+            </div>
+        </div>
+
+        <!-- TEXT -->
+        <div class="md:pl-4 lg:pl-8">
+            <p class="text-[#d94126] font-bold text-xs tracking-[0.25em] uppercase mb-3">Discover Our Story</p>
+            <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#3d110d] leading-tight mb-6">
+                More Than Just <span class="font-script text-[#d94126]">Good Food</span>
+            </h2>
+            <p class="text-[#6e5d54] text-sm md:text-base leading-relaxed mb-5">
+                Crave House hadir dari kecintaan terhadap makanan lezat dan keinginan untuk menciptakan pengalaman kuliner yang menyenangkan.
+            </p>
+            <p class="text-[#6e5d54] text-sm md:text-base leading-relaxed mb-8">
+                Kami percaya bahwa setiap gigitan harus membawa kebahagiaan. Itulah sebabnya kami hanya menggunakan bahan-bahan segar berkualitas tinggi, resep rahasia yang disempurnakan, dan sedikit sentuhan cinta dalam setiap sajian.
+            </p>
+            <a href="about.html" class="inline-block bg-white text-[#d94126] border-2 border-[#d94126] hover:bg-[#d94126] hover:text-white font-bold px-8 py-3 rounded-full text-sm transition shadow-sm">
+                Kenali Kami Lebih Dekat
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED MENU  -->
+<section class="bg-white py-20 px-5 md:px-10 lg:px-16 border-y border-[#ede4d5]">
+    <div class="max-w-7xl mx-auto text-center">
+        <p class="text-[#d94126] font-bold text-xs tracking-[0.2em] uppercase mb-2">Our Best Sellers</p>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-[#231915] mb-4">
+            Menu <span class="text-[#f5b027]">Favorit</span> Pelanggan
+        </h2>
+        <p class="text-[#6e5d54] mb-12 max-w-lg mx-auto text-sm">
+            Cobain menu-menu andalan kami yang selalu jadi incaran. Pasti bikin kamu pengen nambah lagi!
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 lg:gap-8">
+            
+            <div class="bg-[#f9f5ee] rounded-3xl p-5 shadow-sm hover:shadow-md transition text-left border border-[#ede4d5]">
+                <img src="images/bigmacc.jpeg" alt="Big Mac Burger" class="w-full h-56 md:h-60 lg:h-64 object-cover rounded-2xl mb-4 bg-[#e3d8c6]">
+                <h3 class="font-bold text-lg lg:text-xl text-[#231915] mb-1">Big Mac Burger</h3>
+                <p class="text-xs lg:text-sm text-[#6e5d54] mb-4">Dua lapis daging sapi juicy dengan saus spesial lumer.</p>
+                <div class="flex justify-between items-center">
+                    <p class="font-extrabold text-base lg:text-lg text-[#d94126]">Rp 42.000</p>
+                    <a href="menu.html" aria-label="Lihat Big Mac Burger" class="bg-[#f5b027] hover:bg-[#e09d19] text-[#231915] p-2 rounded-full transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-[#f9f5ee] rounded-3xl p-5 shadow-sm hover:shadow-md transition text-left border border-[#ede4d5]">
+                <img src="images/panas.jpeg" alt="Ayam Krispy" class="w-full h-56 md:h-60 lg:h-64 object-cover rounded-2xl mb-4 bg-[#e3d8c6]">
+                <h3 class="font-bold text-lg lg:text-xl text-[#231915] mb-1">PaNas 1 (Ayam Krispy)</h3>
+                <p class="text-xs lg:text-sm text-[#6e5d54] mb-4">Ayam goreng super renyah di luar, empuk di dalam + Nasi.</p>
+                <div class="flex justify-between items-center">
+                    <p class="font-extrabold text-base lg:text-lg text-[#d94126]">Rp 36.500</p>
+                    <a href="menu.html" aria-label="Lihat PaNas 1" class="bg-[#f5b027] hover:bg-[#e09d19] text-[#231915] p-2 rounded-full transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-[#f9f5ee] rounded-3xl p-5 shadow-sm hover:shadow-md transition text-left border border-[#ede4d5] sm:col-span-2 md:col-span-1">
+                <img src="images/kopisusu.jpeg" alt="Kopi Susu" class="w-full h-56 md:h-60 lg:h-64 object-cover rounded-2xl mb-4 bg-[#e3d8c6]">
+                <h3 class="font-bold text-lg lg:text-xl text-[#231915] mb-1">Es Kopi Susu Aren</h3>
+                <p class="text-xs lg:text-sm text-[#6e5d54] mb-4">Espresso blend dengan manisnya gula aren asli.</p>
+                <div class="flex justify-between items-center">
+                    <p class="font-extrabold text-base lg:text-lg text-[#d94126]">Rp 18.500</p>
+                    <a href="menu.html" aria-label="Lihat Es Kopi Susu Aren" class="bg-[#f5b027] hover:bg-[#e09d19] text-[#231915] p-2 rounded-full transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12">
+            <a href="menu.html" class="inline-block bg-[#3d110d] hover:bg-[#231915] text-white font-bold px-10 py-4 rounded-full text-sm transition shadow-md">
+                Lihat Semua Menu
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="py-20 px-5 md:px-10 lg:px-16">
+    <div class="max-w-7xl mx-auto bg-[#f5b027] rounded-[2rem] p-10 md:p-16 text-center shadow-lg relative overflow-hidden">
+        <div class="absolute -top-10 -left-10 w-40 h-40 bg-white/20 rounded-full blur-2xl"></div>
+        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#d94126]/30 rounded-full blur-2xl"></div>
+        <h2 class="relative z-10 text-3xl md:text-5xl font-extrabold text-[#3d110d] mb-4 leading-tight">
+            Lapar? Jangan Ditahan! <br>
+            <span class="font-script text-[#d94126]">Order Crave House Sekarang</span>
+        </h2>
+        <p class="relative z-10 text-[#3d110d]/80 mb-8 max-w-xl mx-auto text-sm md:text-base font-medium">
+            Pesan menu favoritmu sekarang dan rasakan kelezatannya. Tersedia untuk makan di tempat, bawa pulang, maupun pesan antar.
+        </p>
+        <div class="relative z-10 flex flex-wrap justify-center gap-4">
+            <a href="menu.html" class="bg-[#3d110d] hover:bg-[#231915] text-white font-bold px-8 py-4 rounded-full text-sm transition">
+                Pesan Sekarang
+            </a>
+            <a href="https://wa.me/6282137678534" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-[#f9f5ee] text-[#3d110d] font-bold px-8 py-4 rounded-full text-sm transition flex items-center gap-2">
+                <span>💬</span> Chat WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!--  FOOTER  -->
+<footer class="bg-[#3d110d] text-[#f9e8d2]/80 pt-16 pb-8 border-t border-[#f5b027]/20">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 lg:px-14">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+            <!-- BRAND INFO -->
+            <div>
+                <a href="home.html" class="inline-block mb-4">
+                    <span class="font-script text-3xl font-bold text-[#f5b027] leading-none block">Crave House</span>
+                    <span class="text-[10px] tracking-[0.2em] text-[#f9e8d2]/70 uppercase mt-1 block">GOOD FOOD • HAPPY MOOD</span>
+                </a>
+                <p class="text-sm leading-relaxed mb-4 text-[#f9e8d2]/70">
+                    Menyajikan hidangan burger lezat dan ayam krispy renyah dengan bahan segar pilihan untuk menemani setiap momen bahagiamu.
+                </p>
+            </div>
+            <!-- QUICK LINKS -->
+            <div>
+                <h4 class="text-[#f5b027] font-bold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="home.html" class="hover:text-[#f5b027] transition">Home</a></li>
+                    <li><a href="menu.html" class="hover:text-[#f5b027] transition">Menu</a></li>
+                    <li><a href="about.html" class="hover:text-[#f5b027] transition">About</a></li>
+                    <li><a href="testimoni.html" class="hover:text-[#f5b027] transition">Testimoni</a></li>
+                    <li><a href="contact.html" class="hover:text-[#f5b027] transition">Contact</a></li>
+                    <li><a href="developer.html" class="hover:text-[#f5b027] transition">Developer</a></li>
+                </ul>
+            </div>
+            <!-- CONTACT INFO -->
+            <div>
+                <h4 class="text-[#f5b027] font-bold text-sm uppercase tracking-wider mb-4">Hubungi Kami</h4>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-center gap-3"><span class="text-[#d94126] text-lg">📱</span> <a href="https://wa.me/6282137678534" target="_blank" class="hover:text-[#f5b027] transition">+62 821-3767-8534</a></li>
+                    <li class="flex items-center gap-3"><span class="text-[#d94126] text-lg">✉️</span> <a href="mailto:cravehousediy@gmail.com" class="hover:text-[#f5b027] transition">cravehousediy@gmail.com</a></li>
+                    <li class="flex items-center gap-3"><span class="text-[#d94126] text-lg">📸</span> <a href="https://instagram.com/crave_housediy" target="_blank" class="hover:text-[#f5b027] transition">@crave_housediy</a></li>
+                </ul>
+            </div>
+            <!-- JAM OPERASIONAL -->
+            <div>
+                <h4 class="text-[#f5b027] font-bold text-sm uppercase tracking-wider mb-4">Jam Buka</h4>
+                <ul class="space-y-3 text-sm text-[#f9e8d2]/70">
+                    <li>Senin - Jumat:<br><span class="text-white font-semibold">10.00 - 22.00 WIB</span></li>
+                    <li>Sabtu - Minggu:<br><span class="text-white font-semibold">09.00 - 23.00 WIB</span></li>
+                </ul>
+            </div>
+        </div>
+        <!-- COPYRIGHT -->
+        <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-[#f9e8d2]/50">
+            <p>&copy; 2026 Crave House. All rights reserved.</p>
+            <p>Fresh & Hot Every Day.</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuButton = document.getElementById("menuButton");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuButton.addEventListener("click", function () {
+        mobileMenu.classList.toggle("hidden");
+        mobileMenu.classList.toggle("flex");
+        const isOpen = !mobileMenu.classList.contains("hidden");
+        menuButton.innerHTML = isOpen ? "✕" : "☰";
+        menuButton.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.querySelectorAll("#mobileMenu a").forEach(link => {
+        link.addEventListener("click", function () {
+            mobileMenu.classList.add("hidden");
+            mobileMenu.classList.remove("flex");
+            menuButton.innerHTML = "☰";
+            menuButton.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+
+</body>
+</html>
